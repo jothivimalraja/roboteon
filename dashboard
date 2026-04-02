@@ -4,4 +4,7 @@ Move the Denso Layout from Demo to Simulation
 dChange 27th Mar deployed changes
 [200~Run Simulation for Denso Layout
 MFE - Dashboard - CI/CD, Nginx, Route53, loadbalancer and target group Setup
-Execute simulation instance with various planned robots
+Execute simulation instance with various planned robot
+Consolidate existing AOP implementations for error logging and request tracing into a single unified aspect to ensure consistent logging, shared correlation ID handling, and reduced duplication across services
+Validate (version/ dependencies / centralization under parent module roboteon framework) changes in dev instance
+s
